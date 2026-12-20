@@ -1,6 +1,6 @@
 # k-search-dedupe
 
-K0718 · 近重复文档聚合 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0718 · 近重复文档聚合 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 SimHash 汉明距离近重复文档聚合器，按 max_hamming 阈值合并近重复指纹并统计唯一簇数与重复文档数。
 
@@ -11,7 +11,7 @@ SimHash 汉明距离近重复文档聚合器，按 max_hamming 阈值合并近�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import search_dedupe;`：
 
 ```sh
-k add kense-labs/k-search-dedupe --version "^0.1.0"
+k add kense-labs/k-search-dedupe --version "^0.1.1"
 k lock
 k audit
 ```
