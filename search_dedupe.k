@@ -1,7 +1,7 @@
 namespace search_dedupe;
 
 import std;
-import .internal.core;
+import .internal.search_dedupe_core;
 
 struct DedupeReport {
     ok:            bool = false,
@@ -26,7 +26,7 @@ fn group_near(fps: const i64[:], count: i64, max_hamming: i64) -> DedupeReport {
         var matched = false;
         for g in 0..groups {
             let j = reps[g];
-            if core::hamming16(fps[i], fps[j]) <= max_hamming {
+            if search_dedupe_core::hamming16(fps[i], fps[j]) <= max_hamming {
                 matched = true;
                 break;
             }

@@ -1,4 +1,4 @@
-namespace core;
+namespace search_dedupe_core;
 
 import std;
 
