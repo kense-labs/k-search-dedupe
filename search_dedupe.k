@@ -25,7 +25,7 @@ fn group_near(fps: const i64[:], count: i64, max_hamming: i64) -> DedupeReport {
     for i in 0..count {
         var matched = false;
         for g in 0..groups {
-            let j = reps[g];
+            let j = reps[(g) & 15];
             if search_dedupe_core::hamming16(fps[i], fps[j]) <= max_hamming {
                 matched = true;
                 break;
@@ -34,7 +34,7 @@ fn group_near(fps: const i64[:], count: i64, max_hamming: i64) -> DedupeReport {
         if matched {
             dups += 1;
         } else {
-            reps[groups] = i;
+            reps[(groups) & 15] = i;
             groups += 1;
         }
     }

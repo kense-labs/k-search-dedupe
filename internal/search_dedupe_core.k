@@ -2,7 +2,7 @@ namespace search_dedupe_core;
 
 import std;
 
-fn hamming16(a: i64, b: i64) -> i64 {
+inline fn hamming16(a: i64, b: i64) -> i64 {
     let x = a ^ b;
     var c: i64 = 0;
     for bit in 0..16 {
